@@ -52,10 +52,20 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 
 ### 📂 Projetos em destaque
 
+Agentes de IA que desenvolvi como freelancer para clínicas, com diagrama e descrição de cada um:
+
 | Projeto | Descrição |
 |---|---|
-| [Portfólio](https://github.com/Thia-ko/portfolio-thiago) | Agentes de IA, automações e integrações, com diagramas ([ver site](https://thia-ko.github.io/portfolio-thiago/)). |
-| [Clínica Fluxo](https://github.com/Thia-ko/clinica-fluxo) | Sistema de estudo para gestão do fluxo de pacientes de uma clínica. |
+| [Agente SDR de pré-atendimento](https://github.com/Thia-ko/portfolio-thiago/tree/main/projetos/agente-sdr-clinica) | Agente de IA no WhatsApp que qualifica o lead e o encaminha ao atendimento certo, para clínica odontológica. |
+| [Triagem para venda de planos](https://github.com/Thia-ko/portfolio-thiago/tree/main/projetos/plano-vida-triagem-planos) | Agente que faz a triagem do lead, aplica tags e transfere ao setor comercial. |
+| [Pré-atendimento e agendamento](https://github.com/Thia-ko/portfolio-thiago/tree/main/projetos/agente-agendamento-clinica) | Agente que atende fora do expediente e se integra ao sistema de gestão da clínica para consultar horários e marcar consultas. |
+
+Veja todos no [portfólio](https://thia-ko.github.io/portfolio-thiago/).
+
+### 📚 Estudos
+
+| Projeto | Descrição |
+|---|---|
 | [Clone Tab News](https://github.com/Thia-ko/clone-tab-news) | Projeto desenvolvido durante estudos de desenvolvimento web. |
 
 ### 📬 Contato
