@@ -29,6 +29,10 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 
 ### 🛠️ Tecnologias
 
+<table>
+<tr>
+<td width="62%" valign="middle">
+
 **IA** &nbsp;
 <img src="https://img.shields.io/badge/OpenAI-161a20?style=flat-square&logo=openai&logoColor=34d399" alt="OpenAI">
 <img src="https://img.shields.io/badge/Claude-161a20?style=flat-square&logo=anthropic&logoColor=34d399" alt="Claude">
@@ -49,6 +53,13 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 <img src="https://img.shields.io/badge/Python-161a20?style=flat-square&logo=python&logoColor=34d399" alt="Python">
 <img src="https://img.shields.io/badge/Git-161a20?style=flat-square&logo=git&logoColor=34d399" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-161a20?style=flat-square&logo=github&logoColor=34d399" alt="GitHub">
+
+</td>
+<td width="38%" align="center" valign="middle">
+  <img src="assets/tecnologias.png" alt="Ícones: n8n, Claude, OpenAI, Redis, Supabase, SQL, Python, Git, GitHub e WhatsApp" width="300">
+</td>
+</tr>
+</table>
 
 ### 📂 Projetos em destaque
 
