@@ -29,9 +29,9 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 
 ### 🛠️ Tecnologias
 
-<table>
+<table width="100%">
 <tr>
-<td width="55%" valign="middle">
+<td width="50%" valign="middle">
 
 **IA** &nbsp;
 <img src="https://img.shields.io/badge/OpenAI-161a20?style=flat-square&logo=openai&logoColor=34d399" alt="OpenAI">
@@ -55,8 +55,8 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 <img src="https://img.shields.io/badge/GitHub-161a20?style=flat-square&logo=github&logoColor=34d399" alt="GitHub">
 
 </td>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/tecnologias-icones.png" alt="Ícones: n8n, Claude, OpenAI, Redis, Supabase, SQL, Python, Git, GitHub e WhatsApp" width="340">
+<td width="50%" align="center" valign="middle">
+  <img src="assets/tecnologias-icones.png" alt="Ícones: n8n, Claude, OpenAI, Redis, Supabase, SQL, Python, Git, GitHub e WhatsApp" width="330">
 </td>
 </tr>
 </table>
