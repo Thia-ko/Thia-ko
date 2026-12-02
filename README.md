@@ -29,26 +29,9 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 
 ### 🛠️ Tecnologias
 
-**IA** &nbsp;
-<img src="https://img.shields.io/badge/OpenAI-161a20?style=flat-square&logo=openai&logoColor=34d399" alt="OpenAI">
-<img src="https://img.shields.io/badge/Claude-161a20?style=flat-square&logo=anthropic&logoColor=34d399" alt="Claude">
-<img src="https://img.shields.io/badge/Engenharia%20de%20prompts-161a20?style=flat-square" alt="Engenharia de prompts">
-
-**Automação** &nbsp;
-<img src="https://img.shields.io/badge/n8n-161a20?style=flat-square&logo=n8n&logoColor=34d399" alt="n8n">
-<img src="https://img.shields.io/badge/APIs%20REST-161a20?style=flat-square" alt="APIs REST">
-<img src="https://img.shields.io/badge/Webhooks-161a20?style=flat-square" alt="Webhooks">
-<img src="https://img.shields.io/badge/WhatsApp-161a20?style=flat-square&logo=whatsapp&logoColor=34d399" alt="WhatsApp">
-
-**Dados** &nbsp;
-<img src="https://img.shields.io/badge/Supabase-161a20?style=flat-square&logo=supabase&logoColor=34d399" alt="Supabase">
-<img src="https://img.shields.io/badge/Redis-161a20?style=flat-square&logo=redis&logoColor=34d399" alt="Redis">
-<img src="https://img.shields.io/badge/SQL-161a20?style=flat-square&logo=postgresql&logoColor=34d399" alt="SQL">
-
-**Desenvolvimento** &nbsp;
-<img src="https://img.shields.io/badge/Python-161a20?style=flat-square&logo=python&logoColor=34d399" alt="Python">
-<img src="https://img.shields.io/badge/Git-161a20?style=flat-square&logo=git&logoColor=34d399" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-161a20?style=flat-square&logo=github&logoColor=34d399" alt="GitHub">
+<p align="center">
+  <img src="assets/tecnologias.png" alt="Tecnologias: n8n, Claude, OpenAI, Redis, Supabase, SQL, Python, Git, GitHub e WhatsApp" width="604">
+</p>
 
 ### 📂 Projetos em destaque
 
