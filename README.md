@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://thia-ko.github.io/portfolio-thiago/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-34d399?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio"></a>
-  <a href="mailto:thiagosantanadedeus@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-161a20?style=for-the-badge&logo=gmail&logoColor=34d399" alt="E-mail"></a>
-  <a href="https://github.com/Thia-ko/portfolio-thiago"><img src="https://img.shields.io/badge/PROJETOS-161a20?style=for-the-badge&logo=github&logoColor=34d399" alt="Repositório dos projetos"></a>
+  <a href="https://thia-ko.github.io/portfolio-thiago/"><img src="assets/badges/btn-portfolio.png" alt="Portfólio" height="32"></a>
+  <a href="mailto:thiagosantanadedeus@gmail.com"><img src="assets/badges/btn-email.png" alt="E-mail" height="32"></a>
+  <a href="https://github.com/Thia-ko/portfolio-thiago"><img src="assets/badges/btn-projetos.png" alt="Repositório dos projetos" height="32"></a>
 </p>
 
 <table>
@@ -34,25 +34,25 @@ Atualmente, estou aprofundando meus conhecimentos em IA generativa, desenvolvime
 <td width="50%" valign="middle">
 
 **IA** &nbsp;
-<img src="https://img.shields.io/badge/OpenAI-161a20?style=flat-square&logo=openai&logoColor=34d399" alt="OpenAI">
-<img src="https://img.shields.io/badge/Claude-161a20?style=flat-square&logo=anthropic&logoColor=34d399" alt="Claude">
-<img src="https://img.shields.io/badge/Engenharia%20de%20prompts-161a20?style=flat-square" alt="Engenharia de prompts">
+<img src="assets/badges/openai.png" alt="OpenAI" height="22">
+<img src="assets/badges/claude.png" alt="Claude" height="22">
+<img src="assets/badges/prompts.png" alt="Engenharia de prompts" height="22">
 
 **Automação** &nbsp;
-<img src="https://img.shields.io/badge/n8n-161a20?style=flat-square&logo=n8n&logoColor=34d399" alt="n8n">
-<img src="https://img.shields.io/badge/APIs%20REST-161a20?style=flat-square" alt="APIs REST">
-<img src="https://img.shields.io/badge/Webhooks-161a20?style=flat-square" alt="Webhooks">
-<img src="https://img.shields.io/badge/WhatsApp-161a20?style=flat-square&logo=whatsapp&logoColor=34d399" alt="WhatsApp">
+<img src="assets/badges/n8n.png" alt="n8n" height="22">
+<img src="assets/badges/apis.png" alt="APIs REST" height="22">
+<img src="assets/badges/webhooks.png" alt="Webhooks" height="22">
+<img src="assets/badges/whatsapp.png" alt="WhatsApp" height="22">
 
 **Dados** &nbsp;
-<img src="https://img.shields.io/badge/Supabase-161a20?style=flat-square&logo=supabase&logoColor=34d399" alt="Supabase">
-<img src="https://img.shields.io/badge/Redis-161a20?style=flat-square&logo=redis&logoColor=34d399" alt="Redis">
-<img src="https://img.shields.io/badge/SQL-161a20?style=flat-square&logo=postgresql&logoColor=34d399" alt="SQL">
+<img src="assets/badges/supabase.png" alt="Supabase" height="22">
+<img src="assets/badges/redis.png" alt="Redis" height="22">
+<img src="assets/badges/sql.png" alt="SQL" height="22">
 
 **Desenvolvimento** &nbsp;
-<img src="https://img.shields.io/badge/Python-161a20?style=flat-square&logo=python&logoColor=34d399" alt="Python">
-<img src="https://img.shields.io/badge/Git-161a20?style=flat-square&logo=git&logoColor=34d399" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-161a20?style=flat-square&logo=github&logoColor=34d399" alt="GitHub">
+<img src="assets/badges/python.png" alt="Python" height="22">
+<img src="assets/badges/git.png" alt="Git" height="22">
+<img src="assets/badges/github.png" alt="GitHub" height="22">
 
 </td>
 <td width="50%" align="center" valign="middle">
